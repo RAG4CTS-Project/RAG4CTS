@@ -1,6 +1,6 @@
 # RAG4CTS
 
-Deployment version: [Apache IoTDB research branch](https://github.com/apache/iotdb/tree/research/rag4cts)
+Deployment version: [Apache IoTDB AI Node](https://github.com/apache/iotdb/tree/research/rag4cts)
 
 RAG4CTS is a retrieval-augmented time-series forecasting pipeline for short, aligned, equal-length multivariate samples.
 
