@@ -1,0 +1,19 @@
+# Install these dependencies first, then keep the local Chronos-2 weights
+# under `models/chronos-2/`. The scripts load model weights from that local
+# directory, while `chronos-forecasting` provides the `chronos` Python module.
+# Optional TabPFN-TS support can be enabled by additionally installing:
+# - tabpfn-time-series
+# - tabpfn-client
+
+numpy
+pandas
+scipy
+scikit-learn
+tqdm
+torch
+transformers
+accelerate
+safetensors
+sentencepiece
+chronos-forecasting
+fastdtw
